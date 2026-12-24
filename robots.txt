@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danialnazemi.github.io/sitemap.xml
